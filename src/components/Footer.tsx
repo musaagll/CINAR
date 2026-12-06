@@ -135,6 +135,13 @@ export default function Footer() {
             WhatsApp&apos;tan Ulaş
           </a>
         </div>
+
+        <p className="mt-6 text-xs text-slate-500 leading-relaxed text-center sm:text-left">
+          <strong className="font-semibold text-slate-400">Bilgilendirme:</strong>{" "}
+          Firmamız özel teknik servis olarak hizmet vermekte olup, adı geçen
+          markaların yetkili servisi değildir. Marka isimleri yalnızca servis
+          verilen cihaz türlerini belirtmek amacıyla kullanılmıştır.
+        </p>
       </div>
     </footer>
   );
